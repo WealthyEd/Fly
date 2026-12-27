@@ -1,0 +1,5 @@
+# FLY Studio / creative direction 001
+Brand year 2027. Financial Freedom in Motion. Working tagline Money moves with you.
+Obsidian #0B0E13, Flight Lime #C7F65D, Cloud #F5F7FA, Altitude #929BA9. Surface #181E27, border #262C35. Geist and IBM Plex Mono candidates. Tabular figures, generous whitespace, restrained cards, lime key actions, semantic status labels. Avoid casino graphics and generic crypto motifs. Reduced motion and low-end mobile support.
+Explore Flight Systems (directional precision), Liquid Capital (fluid exchange), Financial Culture (editorial/lifestyle). Each: logo, icon, typography, color, illustration, campaign, UI, motion. Recommend one; exploratory flight mark not final. Editable sources.
+Screens: home, wallet, receive/network/QR, quote/convert, international send, recipient, withdrawal, review, tracking, savings, markets, chart/demo order, journal, AI, onboarding, security, verification and error states. Focus receive-to-bank payout. Explicit demo data. Separate asset types.
