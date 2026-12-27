@@ -1,0 +1,3 @@
+# Research register
+Recheck before quoting claims: Phantom https://phantom.com/; Wise https://wise.com/; Cash App https://cash.app/; Sendwave https://www.sendwave.com/; Remitly https://www.remitly.com/; TradingView https://www.tradingview.com/lightweight-charts/; MetaTrader https://www.metatrader5.com/.
+Provider candidates only: Privy, Turnkey, Quidax, Bitnob, Anchor, Fincra. Investigate official docs, eligibility, custody, pricing, KYC, settlement, failure paths and licensing. No confirmed partnerships.
