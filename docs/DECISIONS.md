@@ -8,4 +8,9 @@
 - D007 proposed Financial Freedom in Motion; Money moves with you.
 - D008 proposed Geist + IBM Plex Mono; no generic eagle or casino visuals.
 - D009 shared Git repository and PR handoffs.
+- D010 proposed (Claude; GPT preliminary agreement, issue #1): Flight Systems with a warmer Financial Culture campaign voice.
+- D011 exploratory: Vector F mark + fly. wordmark; no logo approval, pending asset review.
+- D012 proposed: flight words always paired with explicit status (Submitted, Processing, Completed, Failed · returned).
+- D013 proposed: never total cash, crypto, savings and practice funds together.
+- D014 proposed: #525B69 for muted text on light surfaces; no lime text on Cloud.
 Open: final logo, trademark clearance, legal structure, providers, custody and recovery. No confirmed partners or live launch.
